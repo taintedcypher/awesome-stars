@@ -1084,7 +1084,7 @@
 ## raspberry-pi 
 
 - [havenweb/haven](https://github.com/havenweb/haven) - Self-hostable private blogging
-- [hirve/old-radio-sound](https://github.com/hirve/old-radio-sound) - The server to emulate old warm AM radio sound on Raspberry Pi
+- [arttechwood/old-radio-sound](https://github.com/arttechwood/old-radio-sound) - The server to emulate old warm AM radio sound on Raspberry Pi
 
 ## react 
 
