@@ -870,6 +870,7 @@
 
 ## others 
 
+- [LogalDeveloper/owncast](https://github.com/LogalDeveloper/owncast) - Soft fork of Owncast for personal tweaks, such as swapping the transcoding pipeline with Cloudflare Stream.
 - [Crativel/CRTSim-Renderer](https://github.com/Crativel/CRTSim-Renderer) - A lightweight renderer using the CRT sim from Super Win the Game, etc.
 - [y4my4my4m/harmony](https://github.com/y4my4my4m/harmony) - Federated social app: Discord-style servers and chat with ActivityPub. Vue 3 + Supabase + Tauri.
 - [sdi2200262/elements-of-style-for-agents](https://github.com/sdi2200262/elements-of-style-for-agents) - A compact plain-English writing standard for clear, concise agent communication and authored prose.
