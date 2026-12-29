@@ -164,6 +164,7 @@
 - [ubuntu](#ubuntu)
 - [ui](#ui)
 - [userscript](#userscript)
+- [vibe-coding](#vibe-coding)
 - [video](#video)
 - [vim](#vim)
 - [vscode](#vscode)
@@ -1284,6 +1285,10 @@
 ## userscript 
 
 - [filips123/PWAsForFirefox](https://github.com/filips123/PWAsForFirefox) - A tool to install, manage and use Progressive Web Apps (PWAs) in Mozilla Firefox
+
+## vibe-coding 
+
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - The best way to control Claude Code, Codex and more from any computer or phone
 
 ## video 
 
